@@ -1,0 +1,74 @@
+:root {
+    --yellow: rgb(235, 220, 14);
+    --main: rgb(27, 21, 64);
+    --accent: rgb(187, 38, 193);
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    background-image: url(./images/bg-1.jpg);
+}
+
+.bi-calendar-week {
+    color: var(--yellow);
+}
+
+.custom-button {
+    border: 1px solid var(--yellow);
+    padding: 10px 15px;
+    color: var(--yellow);
+}
+
+.custom-button:hover {
+    background-color: var(--yellow);
+}
+
+.section-1 {
+    background-color: var(--main);
+    padding: 25px;
+}
+
+.section-2 {
+    background-image: url(./images/bg-2.jpg);
+    background-size: cover;
+}
+
+.custom-form {
+    background-color: var(--main);
+    padding: 50px 20px;
+    top: 100px;
+}
+
+input {
+    background-color: var(--main);
+    border: none;
+    border-bottom: 1px solid var(--accent);
+}
+
+.bi-calendar-minus {
+    background-color: var(--yellow);
+    border-radius: 50%;
+}
+
+.form-button {
+    background-color: var(--yellow);
+}
+
+.section-3 {
+    background-color: rgb(20, 9, 37);
+    padding: 100px 20px;
+}
+
+.custom-h2-title {
+    color: var(--yellow);
+}
+
+.section-4 {
+    background-image: url(./images/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+}
